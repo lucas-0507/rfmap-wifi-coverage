@@ -309,7 +309,7 @@
           const value = values[row * nx + col];
           if (!Number.isFinite(value)) continue;
           ctx.fillStyle = colorFor(value);
-          ctx.fillRect(ox + col * cw, oy + row * ch, cw + 0.5, ch + 0.5);
+          ctx.fillRect(ox + col * cw, oy + (ny - 1 - row) * ch, cw + 0.5, ch + 0.5);
         }
       }
       ctx.globalAlpha = 1;
